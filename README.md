@@ -13,3 +13,6 @@ I’m a Python developer focused on building automation, machine learning system
 - Machine learning models for decision support
 - Browser-based tools and interactive dashboards
 - Data analysis and reporting systems
+
+## Ideal client description
+My ideal client is a founder or operations manager at a Kenyan wholesale, retail, or services business with 5 to 50 staff. They are spending hours on repetitive data and communication tasks that Python could handle automatically. They are not looking for an IT department: they want a reliable freelancer who builds something, explains it clearly, and is available on WhatsApp when something breaks.
